@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You & Me ♡</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:#ffe1f0;font-family:Georgia,serif;background:radial-gradient(ellipse at 50% 20%,#4a0b32 0,#170716 45%,#050307 100%);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#ff70b8 1px,transparent 1.5px),radial-gradient(#ffd3e7 1px,transparent 1.5px);background-size:79px 87px,137px 121px;opacity:.38}
+header{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(18px,5vw,65px);border-bottom:1px solid #ff4a9b55}
+.brand{font-size:clamp(22px,4vw,32px);font-style:italic;color:#ff79b9;text-shadow:0 0 15px #ff168b}
+nav{display:flex;gap:clamp(10px,3vw,30px);font:14px Arial,sans-serif}nav a{color:#ffc1dd;text-decoration:none}
+main{width:min(1050px,94%);margin:auto;position:relative;z-index:1}
+.hero{min-height:390px;display:grid;align-content:center;text-align:center;padding:55px 12px 35px}
+h1{font-size:clamp(42px,8vw,82px);font-weight:normal;font-style:italic;color:#ff7cba;text-shadow:0 0 12px #ff168b,0 0 32px #ff168b;margin:0 0 18px}
+.intro{font-size:clamp(17px,2.5vw,23px);line-height:1.7;color:#ffd2e6;font-style:italic}
+.question{display:inline-block;margin:22px auto 0;padding:14px 28px;border:1px solid #ff5ba8;border-radius:40px;color:#ffd4e7;box-shadow:0 0 18px #ff168b66;font-style:italic}
+.section{margin:28px 0 42px}
+.paper{max-width:680px;margin:auto;padding:28px clamp(20px,5vw,48px);background:linear-gradient(135deg,#f8c5d8,#d989ad);color:#321323;transform:rotate(-1deg);box-shadow:0 12px 35px #0008;border-radius:3px}
+.paper h2{text-align:center;font-style:italic;font-size:clamp(25px,4vw,36px);margin:0 0 20px}
+.paper p{font-size:clamp(16px,2.2vw,20px);line-height:1.8;margin:10px 0}
+.heading{text-align:center;color:#ff83bd;font-size:clamp(24px,4vw,34px);font-style:italic;margin:0 0 20px}
+.promises{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.promise{border:1px solid #ff4a9b;border-radius:16px;background:#190914cc;text-align:center;padding:22px 10px;box-shadow:0 0 16px #ff168b22}
+.promise .ico{font-size:30px;color:#ff79b9}.promise h3{font-style:italic;font-size:18px;color:#ff9ac9;margin:12px 0 7px}.promise p{font:14px/1.5 Arial,sans-serif;color:#f6c6dc;margin:0}
+.choice{text-align:center;padding:28px 0 70px}
+.choice h2{font-style:italic;font-weight:normal;color:#ff8fc4;font-size:clamp(25px,4vw,34px)}
+.buttons{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;margin-top:24px}
+button{font:italic 17px Georgia,serif;color:#ffe4f0;border:1px solid #ff4a9b;background:#160711;padding:16px 25px;border-radius:40px;cursor:pointer;box-shadow:0 0 15px #ff168b44;transition:.2s}
+button:hover{transform:translateY(-3px);box-shadow:0 0 24px #ff168b99}
+button.primary{background:linear-gradient(100deg,#ff168b,#a90056);border-color:#ff8bc1;min-width:250px}
+#reply{display:none;margin:24px auto 0;max-width:620px;padding:17px;border:1px solid #ff65aa;border-radius:14px;background:#190914;color:#ffd8e9;line-height:1.7}
+footer{text-align:center;color:#d18bad;padding:20px;border-top:1px solid #ff4a9b33;font-style:italic}
+@media(max-width:680px){nav{display:none}.promises{grid-template-columns:repeat(2,1fr)}.hero{min-height:330px}.paper{transform:none}}
+</style>
+</head>
+<body>
+<header><div class="brand">You &amp; Me ♡</div><nav><a href="#home">⌂ Home</a><a href="#story">♡ Our Story</a><a href="#promise">☆ My Promise</a><a href="#choice">✉ A Question</a></nav></header>
+<main>
+<section class="hero" id="home">
+<h1>Let's Try Again... ♡</h1>
+<div class="intro">I made a mistake...<br>But my feelings for you are still real.<br>I really want you back... ♡</div>
+<div class="question">Are you ready to give us another chance? ♡</div>
+</section>
+<section class="section" id="story"><div class="paper">
+<h2>Why I Want You Back? ♡</h2>
+<p>♡ Because what we shared means so much to me...</p>
+<p>♡ Because I know I made mistakes, and I want to learn from them.</p>
+<p>♡ Because I still care about you and would love the chance to do better.</p>
+</div></section>
+<section class="section" id="promise">
+<h2 class="heading">My Promise to You</h2>
+<div class="promises">
+<div class="promise"><div class="ico">♧</div><h3>I'll do better</h3><p>I'll learn from my mistakes.</p></div>
+<div class="promise"><div class="ico">♡</div><h3>I'll always care</h3><p>Your feelings will matter to me.</p></div>
+<div class="promise"><div class="ico">☼</div><h3>I'll be there</h3><p>With honesty and patience.</p></div>
+<div class="promise"><div class="ico">☆</div><h3>I'll respect you</h3><p>Your choices and your time.</p></div>
+</div>
+</section>
+<section class="choice" id="choice">
+<h2>So... can we start again? ♡</h2>
+<div class="buttons">
+<button class="primary" onclick="reply('Thank you for giving us another chance. I want to rebuild things slowly, honestly, and together. ♡')">♡ Yes, Let's Start Again ♡</button>
+<button onclick="reply('I understand. Take the time you need. I respect your feelings, and there is no pressure. ♡')">♡ I Trust You, But I Need Time ♡</button>
+</div>
+<div id="reply" role="status"></div>
+</section>
+</main>
+<footer>Made with honesty, hope &amp; care ♡</footer>
+<script>
+function reply(message){const box=document.getElementById('reply');box.textContent=message;box.style.display='block';box.scrollIntoView({behavior:'smooth',block:'nearest'});}
+</script>
+</body>
+</html>
