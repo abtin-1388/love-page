@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our little universe ✦</title>
+<style>
+:root{--pink:#ff168b;--deep:#16091d;--gold:#f6d98b;--cream:#fff8e9}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff;background:
+ radial-gradient(circle at 15% 10%,#ff168b55 0 2px,transparent 4px),
+ radial-gradient(circle at 80% 30%,#ff168b44 0 2px,transparent 5px),
+ radial-gradient(ellipse at 50% 0%,#8d075c 0%,#270b2b 40%,#09050d 100%);
+ font-family:Georgia,serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:
+ radial-gradient(#ff4ba8 1px,transparent 1.5px),radial-gradient(#ffe8a6 1px,transparent 1.5px);
+ background-size:83px 91px,127px 139px;background-position:0 0,40px 50px}
+header{text-align:center;padding:24px 12px 16px}
+h1{font:700 clamp(25px,6vw,42px) Arial,sans-serif;letter-spacing:4px;margin:0;text-shadow:0 0 18px #ff168b}
+.subtitle{color:#e9bfd6;font-style:italic;margin:12px 0 0}
+main{width:min(920px,94%);margin:0 auto 38px;padding:24px 18px 34px;border:1px solid #ffffff20;border-radius:28px;background:linear-gradient(145deg,#170b20ed,#08050beF);box-shadow:0 18px 60px #0009;position:relative}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:650px;margin:10px auto 28px}
+.stat{border:1px solid #ffffff25;background:#ffffff0b;border-radius:12px;text-align:center;padding:12px 6px}
+.stat strong{display:block;color:var(--gold);font-size:clamp(22px,5vw,32px)}
+.stat span{font:11px Arial,sans-serif;letter-spacing:2px;color:#c9afc5}
+.hero{min-height:230px;display:grid;place-items:center;margin:10px 0 25px;background:linear-gradient(90deg,#09050d,#17091b,#09050d);border-radius:8px}
+.open-note{border:1px solid #f5dfb0;background:var(--cream);color:#39202b;padding:25px 28px;width:min(470px,94%);border-radius:8px;box-shadow:0 8px 30px #0008;cursor:pointer;text-align:center;transition:.2s}
+.open-note:hover{transform:translateY(-3px)}
+.eyebrow{font:10px Arial,sans-serif;letter-spacing:3px;color:#94794c}
+.note-title{font-size:clamp(26px,6vw,38px);font-style:italic;color:#8b173d;margin:12px 0}
+.note-copy{line-height:1.75;font-size:15px}
+.signature{font-style:italic;font-size:25px;color:#8b173d;margin-top:18px}
+.section-title{text-align:center;color:var(--gold);letter-spacing:3px;font-size:clamp(14px,3vw,19px);margin:25px 0 8px}
+.hint{text-align:center;color:#c9afc5;font-style:italic;font-size:13px;margin:0 0 20px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.memory{min-height:150px;padding:18px 12px;border:1px solid #ffffff28;border-radius:15px;background:linear-gradient(145deg,#29102e,#100817);color:#fff;text-align:center;cursor:pointer;transition:.25s}
+.memory:hover{transform:translateY(-5px);border-color:#ff75b8}
+.symbol{font-size:25px;color:var(--gold);display:block;margin-bottom:12px}
+.memory b{letter-spacing:2px;font-size:12px}
+.memory small{display:block;color:#c9afc5;font-style:italic;margin-top:9px}
+footer{text-align:center;color:#b995b1;font-size:12px;margin-top:25px}
+.heart{position:fixed;bottom:-30px;color:#ff3a98;opacity:.8;animation:floatUp linear forwards;pointer-events:none;z-index:3}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+.overlay{position:fixed;inset:0;background:#050208d9;display:none;place-items:center;padding:18px;z-index:5}
+.overlay.show{display:grid}
+.modal{max-width:460px;width:100%;background:var(--cream);color:#38212b;border:2px solid #e8d5a5;border-radius:10px;padding:28px;text-align:center;position:relative;box-shadow:0 15px 50px #0009}
+.close{position:absolute;right:10px;top:8px;border:1px solid #bba98b;background:transparent;border-radius:50%;width:30px;height:30px;cursor:pointer}
+.modal h2{color:#8b173d;font-style:italic;font-size:30px}
+.modal p{line-height:1.8}
+.settings{margin:28px auto 0;max-width:560px;border-top:1px solid #ffffff20;padding-top:18px}
+.settings label{display:block;font:12px Arial,sans-serif;color:#d9bdd0;margin:10px 0 5px}
+.settings input{width:100%;padding:11px;border:1px solid #ffffff35;border-radius:8px;background:#ffffff10;color:white}
+.settings button{margin-top:12px;padding:10px 16px;background:#a20d5e;color:white;border:0;border-radius:8px;cursor:pointer}
+@media(max-width:600px){main{padding:18px 12px 26px}.cards{grid-template-columns:1fr}.memory{min-height:115px}.hero{min-height:215px}.stats{gap:6px}}
+</style>
+</head>
+<body>
+<header>
+ <h1 id="pageName">ALEX DEV</h1>
+ <p class="subtitle">Cada segundo a tu lado es mi lugar favorito en el mundo</p>
+</header>
+<main>
+ <div class="stats">
+  <div class="stat"><strong id="days">—</strong><span>DÍAS JUNTOS</span></div>
+  <div class="stat"><strong>♥</strong><span>RECUERDOS</span></div>
+  <div class="stat"><strong>∞</strong><span>AMOR</span></div>
+ </div>
+ <section class="hero">
+  <button class="open-note" id="openNote">
+   <div class="eyebrow">✦ ETERNAMENTE JUNTOS ✦</div>
+   <div class="note-title">Amor de mi vida,</div>
+   <div class="note-copy">Hoy celebro la suerte de tenerte en mi camino. Gracias por cada sonrisa, cada recuerdo y cada momento compartido.</div>
+   <div class="signature">— Por siempre tuyo ♥</div>
+  </button>
+ </section>
+ <h2 class="section-title">TRES PROMESAS PARA NUESTRO CAMINO</h2>
+ <p class="hint">Toca cada tarjeta para descubrir un poco de nuestra historia</p>
+ <section class="cards">
+  <button class="memory" data-title="Nuestro ayer" data-message="Cada recuerdo guarda un pedacito de nuestra historia."><span class="symbol">✦</span><b>I. NUESTRO AYER</b><small>Toca para recordar</small></button>
+  <button class="memory" data-title="Nuestro hoy" data-message="Hoy quiero seguir creando momentos bonitos contigo."><span class="symbol">♥</span><b>II. NUESTRO HOY</b><small>Toca para sonreír</small></button>
+  <button class="memory" data-title="Nuestro mañana" data-message="Que nunca nos falten sueños, paciencia y motivos para elegirnos."><span class="symbol">∞</span><b>III. NUESTRO MAÑANA</b><small>Toca para soñar</small></button>
+ </section>
+ <div class="settings">
+  <div class="eyebrow">PERSONALIZA TU PÁGINA</div>
+  <label for="nameInput">Nombre o título</label><input id="nameInput" value="ALEX DEV" maxlength="35">
+  <label for="dateInput">Fecha de inicio (para contar los días)</label><input id="dateInput" type="date">
+  <button id="save">Guardar cambios</button>
+ </div>
+ <footer>Hecho con cariño ✦</footer>
+</main>
+<div class="overlay" id="overlay">
+ <div class="modal"><button class="close" id="close">×</button><div class="eyebrow">✦ UN MENSAJE PARA TI ✦</div><h2 id="modalTitle">Amor de mi vida</h2><p id="modalText">Gracias por estar aquí.</p><div class="signature">♥</div></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+function show(title,message){$('modalTitle').textContent=title;$('modalText').textContent=message;$('overlay').classList.add('show')}
+$('openNote').addEventListener('click',()=>show('Amor de mi vida','Hoy celebro la suerte de tenerte en mi camino. Si pudiera elegir de nuevo, volvería a guardar un lugar para ti en cada uno de mis días.'));
+document.querySelectorAll('.memory').forEach(card=>card.addEventListener('click',()=>show(card.dataset.title,card.dataset.message)));
+$('close').addEventListener('click',()=>$('overlay').classList.remove('show'));
+$('overlay').addEventListener('click',e=>{if(e.target===$('overlay'))$('overlay').classList.remove('show')});
+$('save').addEventListener('click',()=>{
+ const name=$('nameInput').value.trim()||'ALEX DEV';$('pageName').textContent=name;
+ const date=$('dateInput').value;
+ if(date){const start=new Date(date+'T00:00:00');const now=new Date();const diff=Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate())-start)/86400000);$('days').textContent=diff>=0?diff:'—';}
+ else $('days').textContent='—';
+});
+setInterval(()=>{const h=document.createElement('span');h.className='heart';h.textContent=Math.random()>.5?'♥':'✦';h.style.left=Math.random()*100+'vw';h.style.fontSize=(12+Math.random()*18)+'px';h.style.animationDuration=(5+Math.random()*5)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),10500)},650);
+</script>
+</body>
+</html>
